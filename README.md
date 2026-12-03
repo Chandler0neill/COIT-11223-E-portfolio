@@ -1,6 +1,7 @@
 # COIT-11223-E-portfolio
 A Repository containing 4 E-portfolios.  
 
+# Portfolio 1 Artificial Intelligence
 # Artefact 1 What is AI? and how it actually works
 <img width="519" height="294" alt="image" src="https://github.com/user-attachments/assets/4a81a2e0-866c-43a2-8d03-6f1ff97aff9e" />
 
@@ -47,6 +48,22 @@ Chow, AR & Perrigo, B 2025, ‘Google’s new AI tool generates convincing deepf
 Evershed, N, Bogle, A, Hohnen, M & Nicholas, J 2026, ‘“Scary”: how misinformation and AI hallucinations are infiltrating Australia’s parliament’, The Guardian, 31 August, viewed 26 November 2026, https://www.theguardian.com/australia-news/2026/sep/01/how-misinformation-ai-hallucinations-infiltrating-australian-parliament
 
 CSIRO 2024, AI Explained: It's maths, not magic (a simple guide) [YouTube video], 10 May, viewed 26 November 2026, https://www.youtube.com/watch?v=5mHxO2JpCR0
+
+
+
+# Portfolio 2 Ethical Theory
+# Artefact 1 Act utilitarianism 
+Drones in Wildfire and emergency response
+<img width="1342" height="516" alt="image" src="https://github.com/user-attachments/assets/e9a61a99-a2fa-416d-a8b5-2630fc60a743" />
+
+# Summary of the Artefact
+This article Discusses the uncrewed aircraft systems (drones) that were recently used in wildfires in Oregon USA. It explores how drones supported emergency response teams through search and rescue, aerial mapping, monitoring and assessing damage caused by wildfires. The article highlights the benefits that this technology brings to the table to improve emergency response. It also lists some important considerations such as infrastructure and the potential saftey concerns this may create.
+
+# Justification on why I chose this Artefact
+
+
+
+
 
 
 
