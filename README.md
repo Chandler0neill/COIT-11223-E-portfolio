@@ -62,6 +62,16 @@ This article Discusses the uncrewed aircraft systems (drones) that were recently
 # Justification on why I chose this Artefact
 I chose this artefact as it connects to Act Utilitarianism because this theory evaluates actions based on their consequences and whether they produce the greatest overall benefit. In the context of the article using the drone technology to assist in emergency response can help save human lives while presenting with some downsides such as the ethical dilemmas that are involved. Using what I have learnt in class has allowed me to critically think about these issues rather than just seeing these types of dilemas are simply positive or negative. This has shown me that IT professionals need to carefully consider both the benefits and possible consequences of new technologies before deciding whether using them is ethically acceptable.
 
+# Artefact 2 Kantianism
+Automated consent and the privacy concerns
+<img width="1506" height="450" alt="image" src="https://github.com/user-attachments/assets/42295fba-6cce-4c0c-8f10-fe3f2ea9e326" />
+
+# Summary of the artifact
+Andreotta's (2025) article, Does Automated Consent Undermine Informed Consent?, Discusses software that allows users to have online privacy agreements automatically accepted. Due to the length of these policies and agreements it explains how users may not understand what they are even agreeing to. The author looks at whether people can really give informed consent when software makes decisions on their behalf. They also discuss how automated systems can be designed to take people's privacy choices into account. The article mentions moral responsibility when designing technology that users interact with.
+
+# Justification on why I chose this Artefact
+I chose this artefact as I believe it pairs well when learning about ethical theory. It connects to Kantianism, which emphasises moral duties and treating individuals as ends in themselves rather than simply as a means to achieve an outcome. I found the Artefact very relevant as an IT student as in the future I may be required to question design decisions similar to these and can utilise ethical theory to help me make informed decisions. In summary it shows that IT professionals have to balance designing convenient systems that simultaniusly respecct the users privacy and individual choices.
+
 
 
 
