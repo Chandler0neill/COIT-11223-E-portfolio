@@ -72,7 +72,15 @@ Andreotta's (2025) article, Does Automated Consent Undermine Informed Consent?, 
 # Justification on why I chose this Artefact
 I chose this artefact as I believe it pairs well when learning about ethical theory. It connects to Kantianism, which emphasises moral duties and treating individuals as ends in themselves rather than simply as a means to achieve an outcome. I found the Artefact very relevant as an IT student as in the future I may be required to question design decisions similar to these and can utilise ethical theory to help me make informed decisions. In summary it shows that IT professionals have to balance designing convenient systems that simultaniusly respecct the users privacy and individual choices.
 
+# Artefact 3 Social contract theory
+Ethical AI and society
+<img width="1754" height="1198" alt="image" src="https://github.com/user-attachments/assets/1e8cc5b0-0089-4fcb-a253-5c7ad5ce76ac" />
 
+# Summary of the artifact
+The video explores if it's possible to develop Artificial intelligence that is fair, transparent and accountable. The video discuses key ethical concerns of ai such as privacy issues, algorithm bias, and accountability. Overall, it suggests that AI being "ethical" requires more than good intentions, it needs more regulated guidelines and framework to ensure it a more positive impact on society.
+
+# Justification on why I chose this Artefact
+ I chose this Artefact due to its connection with the social contract theory, which focuses on the relationship between individuals, society and the institutions responsible for protecting the public interest. The video highlights how users are unknowingly having their decisions influenced and have very minimal idea of how this technology even works. Using Ethical theory, I considered whether companies developing AI should be required to be transparent and ensure the users have control over what they are interacting with. This helped me understand that technology companies have responsibilities towards the wider community, not just their users or business interests.
 
 
 
