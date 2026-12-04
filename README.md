@@ -60,7 +60,7 @@ Drones in Wildfire and emergency response
 This article Discusses the uncrewed aircraft systems (drones) that were recently used in wildfires in Oregon USA. It explores how drones supported emergency response teams through search and rescue, aerial mapping, monitoring and assessing damage caused by wildfires. The article highlights the benefits that this technology brings to the table to improve emergency response. It also lists some important considerations such as infrastructure and the potential saftey concerns this may create.
 
 # Justification on why I chose this Artefact
-
+I chose this artefact as it connects to Act Utilitarianism because this theory evaluates actions based on their consequences and whether they produce the greatest overall benefit. In the context of the article using the drone technology to assist in emergency response can help save human lives while presenting with some downsides such as the ethical dilemmas that are involved. Using what I have learnt in class has allowed me to critically think about these issues rather than just seeing these types of dilemas are simply positive or negative. This has shown me that IT professionals need to carefully consider both the benefits and possible consequences of new technologies before deciding whether using them is ethically acceptable.
 
 
 
