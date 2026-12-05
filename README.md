@@ -82,6 +82,22 @@ The video explores if it's possible to develop Artificial intelligence that is f
 # Justification on why I chose this Artefact
  I chose this Artefact due to its connection with the social contract theory, which focuses on the relationship between individuals, society and the institutions responsible for protecting the public interest. The video highlights how users are unknowingly having their decisions influenced and have very minimal idea of how this technology even works. Using Ethical theory, I considered whether companies developing AI should be required to be transparent and ensure the users have control over what they are interacting with. This helped me understand that technology companies have responsibilities towards the wider community, not just their users or business interests.
 
+# Artefact 4 Workshop slides week 4 Ethics and ethical theories
+<img width="1742" height="976" alt="image" src="https://github.com/user-attachments/assets/adfd05c1-6b15-4805-beee-81571b6cb4f9" />
+
+# Summary of the Artefact
+The week 4 workshop slides discusses Ethical theory, more specifically 5 types of ethical theory which include Kantianism, Utilitarianism, Social contract theory and virtue ethics. The workshop uses examples for these in an ICT setting and allows us as students to discuses and have our own thoughts on each example given. It goes on to give the cases for and against each ethical theory.
+
+# Justification on why I chose this Artefact
+I chose this artefact as it helped me develop a better understanding of how ethical theories can be applied to real-world ICT situations. Each of the examples provided applied real-world problems that IT professionals may be required to work through. It also helped me recognise that each ethical theory has its own strengths and weaknesses. Overall, I believe it will be beneficial to me in my future career in IT, and when I'm tasked to make decisions i will be better able to consider the ethical implications of my actions rather than just the technical decisions.
+
+
+Reference List
+Andreotta, A.J. 2025, ‘Does automated consent undermine informed consent?’, Philosophy & Technology, vol. 38, article 112, https://doi.org/10.1007/s13347-025-00945-x.
+
+Kang, D.K., Fischer, E., Olsen, M.J., Adams, J.A. and O’Neil-Dunne, J. 2024, ‘Optimising disaster response: opportunities and challenges with Uncrewed Aircraft System (UAS) technology in response to the 2020 Labour Day wildfires in Oregon, USA’, International Journal of Wildland Fire, vol. 33, no. 8, article WF23089, https://doi.org/10.1071/WF23089.
+
+The Royal Institute of Philosophy 2024, Is ‘Ethical AI’ a Fantasy? – TRIP Annual Symposium 2024 [Video], YouTube, 11 December, https://www.youtube.com/watch?v=fZUeMICiobg.
 
 
 
