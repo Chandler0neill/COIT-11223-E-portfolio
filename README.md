@@ -92,7 +92,7 @@ The week 4 workshop slides discusses Ethical theory, more specifically 5 types o
 I chose this artefact as it helped me develop a better understanding of how ethical theories can be applied to real-world ICT situations. Each of the examples provided applied real-world problems that IT professionals may be required to work through. It also helped me recognise that each ethical theory has its own strengths and weaknesses. Overall, I believe it will be beneficial to me in my future career in IT, and when I'm tasked to make decisions i will be better able to consider the ethical implications of my actions rather than just the technical decisions.
 
 
-Reference List
+# Reference List
 Andreotta, A.J. 2025, ‘Does automated consent undermine informed consent?’, Philosophy & Technology, vol. 38, article 112, https://doi.org/10.1007/s13347-025-00945-x.
 
 Kang, D.K., Fischer, E., Olsen, M.J., Adams, J.A. and O’Neil-Dunne, J. 2024, ‘Optimising disaster response: opportunities and challenges with Uncrewed Aircraft System (UAS) technology in response to the 2020 Labour Day wildfires in Oregon, USA’, International Journal of Wildland Fire, vol. 33, no. 8, article WF23089, https://doi.org/10.1071/WF23089.
